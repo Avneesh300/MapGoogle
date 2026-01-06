@@ -1,0 +1,13 @@
+
+
+.gm-ui-hover-effect {
+  display: none !important;   /* Close button hide */
+}
+
+.custom-info-window {
+  max-width: 120px;
+  max-height: 60px;
+  overflow: hidden;
+  font-size: 12px;
+  padding: 4px;
+}
